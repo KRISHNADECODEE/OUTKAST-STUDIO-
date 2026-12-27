@@ -62,6 +62,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "FOuUKFwrdb0KIo-LUtIINkVlE3tssKswWiTSDRUuvCk",
+    other: {
+      "facebook-domain-verification": "0vimafkn0kkmygv6bkyi2z5v17dfos",
+    },
   },
   manifest: "/manifest.webmanifest",
 };
